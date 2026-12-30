@@ -12,6 +12,15 @@ Getting started
 F-Droid (https://f-droid.org) is a store for open-source apps that works here.
 Google Play is not included.
 
+Explorer integration (optional)
+In PowerShell, run .\ApkExplorer.ps1 Install in this folder.
+Right-click an APK and choose Open with Tinydroid (Show more options on
+Windows 11 if needed). It does not change the default APK app or networking.
+Run Install again after updating or moving the program; if multiple versions
+are present, use -Executable followed by the chosen executable path.
+Run .\ApkExplorer.ps1 Uninstall before deleting this folder.
+If scripts are disallowed by local policy, use drag-and-drop instead.
+
 Updating
 Put the new program into this folder and start it. Apps and their data are
 kept. The old program can be deleted then.
@@ -70,6 +79,15 @@ Memulai
    Pustaka native di dalamnya harus untuk arm64-v8a.
 F-Droid (https://f-droid.org) adalah toko aplikasi sumber terbuka yang bisa
 dipakai di sini. Google Play tidak disertakan.
+
+Integrasi Explorer (opsional)
+Di PowerShell, jalankan .\ApkExplorer.ps1 Install dari folder ini.
+Klik kanan APK dan pilih Open with Tinydroid (Show more options di Windows 11
+jika perlu). Aplikasi default APK dan pengaturan jaringan tidak berubah.
+Jalankan Install lagi setelah memindahkan atau memperbarui program. Jika
+ada beberapa versi, pilih dengan -Executable diikuti lokasi program.
+Jalankan .\ApkExplorer.ps1 Uninstall sebelum menghapus folder ini.
+Jika kebijakan setempat melarang skrip, gunakan seret dan lepas seperti biasa.
 
 Memperbarui
 Taruh program yang baru di folder ini, lalu jalankan. Aplikasi dan datanya

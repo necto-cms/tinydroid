@@ -34,6 +34,24 @@ A heuristic like this can be wrong, so it is worth checking rather than trusting
 
 Drag an `.apk`, `.xapk`, `.apks`, `.apkm` or a `.zip` with APKs into the window to install it. Other files go to the Download folder of the device. A button below the screen allows or blocks the network for apps.
 
+### Open an APK from Windows Explorer
+
+The development branch includes an optional, per-user Explorer menu. In a PowerShell terminal, run the script from the extracted Windows package:
+
+    .\ApkExplorer.ps1 Install
+
+If using an existing Tinydroid ZIP, take the script from `host/win/ApkExplorer.ps1` and specify the executable explicitly:
+
+    .\ApkExplorer.ps1 Install -Executable "C:\Apps\Tinydroid\tinydroid-v0.11.5.exe"
+
+Right-click an `.apk` and select **Open with Tinydroid** (on Windows 11 look under **Show more options** if it is not in the first menu). This uses the existing positional APK launch: if Tinydroid is already running, its single-device mechanism forwards the file to that window. A cold launch from the command line does not guarantee permanent installation; use the existing drag-and-drop installation flow if you want the app to stay installed.
+
+It does not change the default app for APKs, require elevation, or change network or ADB settings. Only a dedicated current-user registry verb is written. Run Install again when moving or updating the executable; remove the verb before deleting the installation:
+
+    .\ApkExplorer.ps1 Uninstall
+
+If your Windows PowerShell policy disallows scripts, leave that policy unchanged and continue using the usual launch method. No background process is added.
+
 Everything lies in the folder of the program. `image` is Android, `storage` has the apps, their data and the log `tinydroid.log`. If that folder cannot be written to, the data goes to `%LOCALAPPDATA%\Tinydroid`. To update, put the new program into the old folder and start it. To uninstall, delete the folder.
 
 ## Linux
